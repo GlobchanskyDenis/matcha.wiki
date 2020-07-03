@@ -15,3 +15,4 @@ Matcha это учебный проект - соц сеть, сайт знако
 
 * `sudo apt-get install postgresql`
 * `sudo apt-get install php7.4-pgsql` (для работы с php нужно установить)
+* `go get github.com/gorilla/websocket`
